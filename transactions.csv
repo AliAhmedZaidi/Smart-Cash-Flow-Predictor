@@ -1,0 +1,33 @@
+Date,Description,Amount,Type
+2024-01-01,Opening stock sale,18000,income
+2024-01-02,Office rent January,12000,expense
+2024-01-03,Product sale electronics,15000,income
+2024-01-04,Employee salary staff 1,22000,expense
+2024-01-05,Freelance design project,8500,income
+2024-01-06,Electricity bill,1200,expense
+2024-01-07,Bulk order client A,32000,income
+2024-01-08,Packaging materials,3500,expense
+2024-01-09,Service fee repair job,4200,income
+2024-01-10,Internet and phone bill,900,expense
+2024-01-11,Product sale clothing,9800,income
+2024-01-12,Delivery charges paid,1500,expense
+2024-01-13,Advance payment received,11000,income
+2024-01-14,Supplier payment goods,18000,expense
+2024-01-15,Commission income,3200,income
+2024-01-16,Bank service charges,400,expense
+2024-01-17,Walk-in customer sale,7600,income
+2024-01-18,Equipment maintenance,2800,expense
+2024-01-19,Repeat client payment,14500,income
+2024-01-20,Office supplies purchased,1100,expense
+2024-01-21,Product sale furniture,21000,income
+2024-01-22,Water and utilities,600,expense
+2024-01-23,Consulting fee received,9000,income
+2024-01-24,Employee salary staff 2,20000,expense
+2024-01-25,Retail sales weekend,13500,income
+2024-01-26,Transportation costs,2200,expense
+2024-01-27,Service contract payment,6800,income
+2024-01-28,Advertising campaign,4500,expense
+2024-01-29,Bulk order client B,28000,income
+2024-01-30,Stationery and printing,800,expense
+2024-01-31,Monthly closing sales,11200,income
+2024-01-31,Miscellaneous expenses,1600,expense

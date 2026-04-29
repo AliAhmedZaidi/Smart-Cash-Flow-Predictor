@@ -1,0 +1,49 @@
+SMART CASH FLOW PREDICTOR — REPORT
+========================================================
+
+Total Income   : Rs. 213,300
+Total Expenses : Rs. 93,100
+Net Balance    : Rs. 120,200
+Profit Margin  : 56.35%
+
+MONTHLY BREAKDOWN
+--------------------------------------------------------
+  Month                Income       Expenses            Net  Result
+  2024-01         Rs. 213,300     Rs. 93,100    +Rs. 120,200  Surplus
+
+30-DAY FORECAST
+--------------------------------------------------------
+Day 01 (01 Feb) : Rs. 127,400
+Day 02 (02 Feb) : Rs. 134,600
+Day 03 (03 Feb) : Rs. 141,800
+Day 04 (04 Feb) : Rs. 149,000
+Day 05 (05 Feb) : Rs. 156,200
+Day 06 (06 Feb) : Rs. 163,400
+Day 07 (07 Feb) : Rs. 170,600
+Day 08 (08 Feb) : Rs. 177,800
+Day 09 (09 Feb) : Rs. 185,000
+Day 10 (10 Feb) : Rs. 192,200
+Day 11 (11 Feb) : Rs. 199,400
+Day 12 (12 Feb) : Rs. 206,600
+Day 13 (13 Feb) : Rs. 213,800
+Day 14 (14 Feb) : Rs. 221,000
+Day 15 (15 Feb) : Rs. 228,200
+Day 16 (16 Feb) : Rs. 235,400
+Day 17 (17 Feb) : Rs. 242,600
+Day 18 (18 Feb) : Rs. 249,800
+Day 19 (19 Feb) : Rs. 257,000
+Day 20 (20 Feb) : Rs. 264,200
+Day 21 (21 Feb) : Rs. 271,400
+Day 22 (22 Feb) : Rs. 278,600
+Day 23 (23 Feb) : Rs. 285,800
+Day 24 (24 Feb) : Rs. 293,000
+Day 25 (25 Feb) : Rs. 300,200
+Day 26 (26 Feb) : Rs. 307,400
+Day 27 (27 Feb) : Rs. 314,600
+Day 28 (28 Feb) : Rs. 321,800
+Day 29 (29 Feb) : Rs. 329,000
+Day 30 (01 Mar) : Rs. 336,200
+
+RISK STATUS : SAFE
+Cash flow looks healthy for the next 30 days.
+========================================================
